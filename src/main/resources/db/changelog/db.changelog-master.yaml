@@ -1,0 +1,27 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/changes/01-create-books-table.yaml
+  - include:
+      file: db/changelog/changes/02-create-users-table.yaml
+  - include:
+      file: db/changelog/changes/03-create-roles-and-users-roles.yaml
+  - include:
+      file: db/changelog/changes/04-insert-roles.yaml
+  - include:
+      file: db/changelog/changes/05-assign-user-role-to-all.yaml
+  - include:
+      file: db/changelog/changes/06-assign-admin-role.yaml
+  - include:
+      file: db/changelog/changes/07-create-categories-table.yaml
+  - include:
+      file: db/changelog/changes/08-create-books-categories-table.yaml
+  - include:
+      file: db/changelog/changes/09-create-shopping-carts-table.yaml
+  - include:
+      file: db/changelog/changes/10-create-cart-items-table.yaml
+  - include:
+      file: db/changelog/changes/11-insert-shopping-carts-for-existing-users.yaml
+  - include:
+      file: db/changelog/changes/12-create-orders-table.yaml
+  - include:
+      file: db/changelog/changes/13-create-order-items-table.yaml
